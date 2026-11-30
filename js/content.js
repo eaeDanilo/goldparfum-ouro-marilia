@@ -7,7 +7,7 @@
 const CONTENT = {
 
   /* ---- PREÇO ---- */
-  precoGrama: "390",              // R$ por grama de ouro maciço
+  precoGrama: "380",              // R$ por grama de ouro maciço
 
   /* ---- CONTATO ---- */
   whatsapp: "5514996812797",       // só números, com 55 + DDD
